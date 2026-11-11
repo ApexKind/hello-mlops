@@ -27,6 +27,12 @@ build/
 dist/
 *.egg-info/
 
+# C/C++ 编译产物
+*.obj
+*.pdb
+*.ilk
+*.exe
+
 # 系统文件
 .DS_Store
 Thumbs.db
