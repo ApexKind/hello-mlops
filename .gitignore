@@ -27,11 +27,16 @@ build/
 dist/
 *.egg-info/
 
-# C/C++ 编译产物
+# C/C++ 编译产物（Windows + Linux）
 *.obj
 *.pdb
 *.ilk
 *.exe
+*.o
+*.out
+phase1-cpp/hello
+phase1-cpp/temp
+phase1-cpp/build/
 
 # 系统文件
 .DS_Store
